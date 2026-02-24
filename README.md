@@ -1,35 +1,32 @@
 # Hi, I'm Humair 👋
 
-## 💻 About Me
-- 🎓 Software Engineering student at the University of Stirling  
-- 🦀 Learning Rust with a focus on systems programming  
-- 🔒 Exploring cybersecurity, networking, and packet-level analysis  
-- 🐧 Linux enthusiast (Arch, Gentoo, Pop!_OS ricing included)
+[![Blue Team](https://img.shields.io/badge/Blue%20Team-SOC%20Engineering-%230093A7)](#)
+[![Core Stack](https://img.shields.io/badge/Core-Rust%20%7C%20Python-orange)](#)
+[![Based In](https://img.shields.io/badge/Based%20In-UAE%20%7C%20Abu%20Dhabi-0A66C2)](#)
 
-## 📘 What I'm Working On
-- Building a modular **Network Intrusion Detection System (NIDS)**  
-  ↳ Rust for packet sniffing  
-  ↳ Python for anomaly detection  
-- Improving my understanding of TCP/IP, HTTP, DNS, DHCP, and Wireshark analysis  
-- Practising Rust fundamentals through small utilities and structured learning  
+---
 
-## 🌱 Currently Learning
-- Rust (ownership, lifetimes, concurrency, crates)  
-- Linux internals & system administration  
-- Networking concepts used in security  
-- Python for data processing and ML (for NIDS)
+## 🔐 Security Engineering Focus
 
-## 🎯 Future Goals
-- Build my first Rust-based security tool  
-- Contribute to open-source Linux or security projects  
-- Move into the cybersecurity + Rust systems space
+I design and build modular security tooling that simulates real-world SOC workflows.
 
-## 📫 Contact
-- LinkedIn: *(www.linkedin.com/in/humair-kashan-b8b257261)*
+From packet capture and anomaly detection to structured alerting and dashboard visualization —  
+my projects are built to mirror how production security systems operate.
 
-### 🛠 Tech Stack
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+**Pipeline mindset:**
 
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HumairKashan&show_icons=true&theme=tokyonight)
+> Capture → Detect → Enrich → Triage → Alert
+
+Performance-critical components are written in Rust.  
+Analytics and visualization layers are built in Python.
+
+---
+
+## 🛡️ SOC Pipeline Architecture
+
+```mermaid
+flowchart LR
+    A[Network Traffic / PCAP] --> B[NIDS - Detection Engine]
+    B --> C[Log Sentinel - Parsing & IoCs]
+    C --> D[SOC Dashboard - Triage View]
+    D --> E[Slack / Email Alerts]
